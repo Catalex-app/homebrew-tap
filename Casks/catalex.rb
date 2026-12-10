@@ -1,6 +1,6 @@
 cask "catalex" do
-  version "0.4.0"
-  sha256 "3fc01d85deb0516d5691264bbe664e4561d29754bc29785a43e035d99746f274"
+  version "0.5.0"
+  sha256 "770701d25e12789dabd33ab278a25c78154e4795f59713895d10e9fbde801f7c"
 
   url "https://github.com/Catalex-app/Catalex/releases/download/v#{version}/Catalex-#{version}-arm64.dmg",
       verified: "github.com/Catalex-app/Catalex/"
