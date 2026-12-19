@@ -1,6 +1,6 @@
 cask "catalex" do
-  version "0.5.1"
-  sha256 "efb81508d9231539f00298d5280df2a8ad9ee229bd394c11fb20ee6b050b6e45"
+  version "0.5.2"
+  sha256 "5eee218036f1cbabe2c468980bf8513b270bd8767cf59f15a65d5d3ccbbdb612"
 
   auto_updates true
 
